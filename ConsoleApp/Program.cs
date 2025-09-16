@@ -9,7 +9,7 @@ class Program
 
         int[,] matriz = new int[n, n];
 
-        // Llenar la matriz con la fórmula
+        
         for (int i = 0; i < n; i++)
         {
             for (int j = 0; j < n; j++)
@@ -18,7 +18,7 @@ class Program
             }
         }
 
-        //Console.WriteLine("\nMatriz completa:\n");
+        
         for (int i = 0; i < n; i++)
         {
             for (int j = 0; j < n; j++)
@@ -27,7 +27,7 @@ class Program
             }
             Console.WriteLine();
         }
-        Console.WriteLine();
+        
         for (int i = 0; i < n; i++)
         {
             for (int j = 0; j < n; j++)
